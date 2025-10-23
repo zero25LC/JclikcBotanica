@@ -1,0 +1,52 @@
+{
+  "title": "Botánica",
+  "date": "13/10/25",
+  "langCodes": [
+    "es"
+  ],
+  "languages": {
+    "es": "español"
+  },
+  "areas": {
+    "es": "Ciencias Naturales"
+  },
+  "levelCodes": [
+    "PRI"
+  ],
+  "levels": {
+    "es": "Primaria (6-12)"
+  },
+  "description": {
+    "es": "Aprenderas poco a poco sobre las plantas y como estas tienen sus propios procesos"
+  },
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "cover": "pexels-jess-vide-4783740.jpg",
+  "mainFile": "prueba.jclic",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 6,
+  "mediaFiles": 12,
+  "totalSize": 501775,
+  "files": [
+    "favicon.ico",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "pexels-christine-clair-388671-1034476-resized.jpg",
+    "pexels-jess-vide-4783740.jpg",
+    "pexels-ken-cheung-3355734-34238817-resized.jpg",
+    "pexels-nishantvy-708900-resized.jpg",
+    "pexels-pixabay-53435-resized.jpg",
+    "pexels-pth686817-34280115-resized.jpg",
+    "pexels-sarimphotos-1033729-resized.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "prueba.jclic",
+    "prueba.jclic.js"
+  ]
+}
